@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>环球足球赛 2026 - 核心玩法原型</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-board">
+                <span class="team-blue">蓝队 <span id="score-blue">0</span></span>
+                <span class="timer"><span id="timer">60</span>s</span>
+                <span class="team-red"><span id="score-red">0</span> 红队</span>
+            </div>
+            <div id="message"></div>
+        </div>
+        <div id="controls-hint">
+            <p><strong>操作：</strong>方向键 / WASD 移动 · K / Z 传球 · L / X 射门 · 空格 开始</p>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

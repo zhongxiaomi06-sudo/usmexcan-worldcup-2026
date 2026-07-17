@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    touch-action: none;
+}
+
+#game-container {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    aspect-ratio: 16/10;
+}
+
+#gameCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: #2E7D32;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+#ui-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px;
+}
+
+#score-board {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.85);
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    backdrop-filter: blur(4px);
+}
+
+.team-blue { color: #38BDF8; }
+.team-red { color: #FB7185; }
+.timer { color: #F59E0B; font-size: 24px; }
+
+#message {
+    align-self: center;
+    background: rgba(15, 23, 42, 0.9);
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+    transform: translateY(-20px);
+}
+
+#message.show {
+    opacity: 1;
+}
+
+#controls-hint {
+    position: absolute;
+    bottom: -40px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+#controls-hint p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    #game-container {
+        aspect-ratio: auto;
+        height: 100vh;
+        max-width: none;
+    }
+
+    #score-board {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .timer { font-size: 18px; }
+
+    #controls-hint {
+        display: none;
+    }
+}
