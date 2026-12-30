@@ -10,6 +10,7 @@
 ```
 
 英文备用（部分平台英文效果更好，可在中文后附加）：
+
 ```
 low poly cartoon 3D, vibrant colors, clean shapes, mobile game art, 
 FIFA World Cup 2026, soccer theme, bright lighting, no text
@@ -26,6 +27,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：2048×2048
 **用途**：给造世界作为整体地形参考，一次性看清球场布局
 **Prompt**：
+
 ```
 低多边形卡通3D风格足球场完整俯视图，鲜艳色彩，手机游戏美术，
 绿色草坪，白色边线、中线、中圈、禁区、点球点，
@@ -40,6 +42,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：2048×2048
 **用途**：球场地面贴图 / 高度参考
 **Prompt**：
+
 ```
 足球场俯视图，低多边形卡通3D风格，完美绿色草坪纹理，
 白色场地标线，中圈，禁区，点球点，
@@ -51,6 +54,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：512×512
 **用途**：造世界 terrain 材质
 **Prompt**：
+
 ```
 无缝拼接卡通草坪纹理，低多边形3D游戏风格，
 鲜绿色，短草，俯视角度，均匀光照，
@@ -62,6 +66,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1024×1024（透明 PNG）
 **用途**：边线、中线、禁区、中圈
 **Prompt**：
+
 ```
 足球场白色标线俯视图，中圈，禁区，边线，
 低多边形卡通风格，透明背景，干净线条，
@@ -73,6 +78,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1024×1024
 **用途**：看台人群低模贴图
 **Prompt**：
+
 ```
 低多边形卡通3D体育场观众席纹理，彩色观众，
 简洁面部表情，欢呼的球迷，正面视角，
@@ -84,6 +90,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1920×1080
 **用途**：美国球场背景
 **Prompt**：
+
 ```
 低多边形卡通3D足球场背景，美国主题，
 现代城市天际线，霓虹灯，蓝天，体育场灯光，
@@ -95,6 +102,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1920×1080
 **用途**：加拿大球场背景
 **Prompt**：
+
 ```
 低多边形卡通3D足球场背景，加拿大主题，
 雪山，枫叶，森林，晴朗天空，体育场观众，
@@ -106,6 +114,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1920×1080
 **用途**：墨西哥球场背景
 **Prompt**：
+
 ```
 低多边形卡通3D足球场背景，墨西哥主题，
 玛雅纹样，仙人掌，温暖夕阳，体育场观众，
@@ -117,6 +126,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1024×256
 **用途**：围栏广告
 **Prompt**：
+
 ```
 低多边形卡通3D体育场广告板，2026世界杯主题，
 绿白配色，简洁几何图案，无文字，
@@ -132,6 +142,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：每队 1 套（正面 + 侧面 + 背面）
 **用途**：造世界生成 3D 角色
 **Prompt**：
+
 ```
 3D Q版低多边形足球运动员，[国家]国家队球衣，
 短发，微笑，干净白色背景，
@@ -147,6 +158,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **用途**：动作/姿态参考
 
 **站立**：
+
 ```
 3D Q版低多边形足球运动员，[国家]球衣，站立姿势，
 抱着足球，微笑，干净白色背景，
@@ -154,6 +166,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **奔跑**：
+
 ```
 3D Q版低多边形足球运动员，[国家]球衣，奔跑姿势，
 动态动作，干净白色背景，
@@ -161,6 +174,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **射门**：
+
 ```
 3D Q版低多边形足球运动员，[国家]球衣，踢球姿势，
 射门动作，干净白色背景，
@@ -168,6 +182,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **庆祝**：
+
 ```
 3D Q版低多边形足球运动员，[国家]球衣，庆祝姿势，
 双臂高举，开心表情，干净白色背景，
@@ -179,6 +194,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：2~3 张
 **用途**：守门员造型参考
 **Prompt**：
+
 ```
 3D Q版低多边形足球守门员，[国家]守门员球衣，
 戴手套，扑救跳跃姿势，干净白色背景，
@@ -194,6 +210,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：4~6 张
 **用途**：3D 足球生成
 **Prompt**：
+
 ```
 低多边形卡通3D足球，经典黑白五边形图案，
 多个角度展示，干净白色背景，
@@ -205,6 +222,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：3 张
 **用途**：球门模组参考
 **Prompt**：
+
 ```
 低多边形卡通3D足球门，白色门框，绿色球网，
 正面和侧面视角，干净白色背景，
@@ -216,6 +234,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：2 张
 **用途**：角旗道具
 **Prompt**：
+
 ```
 低多边形卡通3D足球角旗，白色旗杆，红色三角旗，
 干净白色背景，游戏道具参考，鲜艳色彩，无文字
@@ -226,6 +245,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：2 张
 **用途**：结算/奖励展示
 **Prompt**：
+
 ```
 低多边形卡通3D FIFA世界杯奖杯，金色，闪亮，
 干净白色背景，游戏道具参考，明亮光照，无文字
@@ -240,6 +260,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：512×256（透明 PNG）
 **用途**：主菜单
 **Prompt**：
+
 ```
 手机游戏开始按钮，低多边形卡通足球主题，
 绿白配色，圆角矩形，透明背景，
@@ -251,6 +272,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：256×256（透明 PNG）
 **用途**：UI 通用
 **Prompt**：
+
 ```
 手机游戏设置按钮图标，低多边形卡通足球主题，
 齿轮图标，绿白配色，透明背景，
@@ -262,6 +284,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：256×256（透明 PNG）
 **用途**：UI 通用
 **Prompt**：
+
 ```
 手机游戏返回按钮图标，低多边形卡通足球主题，
 向左箭头，绿白配色，透明背景，
@@ -273,6 +296,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1024×512（透明 PNG）
 **用途**：HUD
 **Prompt**：
+
 ```
 手机游戏比分牌面板，低多边形卡通足球主题，
 绿白配色，矩形边框，透明背景，
@@ -284,6 +308,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1024×1024（透明 PNG）
 **用途**：游戏结束
 **Prompt**：
+
 ```
 手机游戏胜利结算面板，低多边形卡通足球主题，
 金色星星，绿白配色，庆祝边框，
@@ -295,6 +320,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1024×1024（透明 PNG）
 **用途**：游戏结束
 **Prompt**：
+
 ```
 手机游戏失败结算面板，低多边形卡通足球主题，
 灰色调，简洁边框，透明背景，
@@ -307,6 +333,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **用途**：选队界面
 
 **阿根廷示例**：
+
 ```
 低多边形卡通3D阿根廷国旗图标，天蓝白条纹，
 太阳徽章，圆角方形，干净白色背景，
@@ -318,6 +345,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ### U06：虚拟摇杆 + A/B 按钮
 
 **虚拟摇杆底座**：
+
 ```
 手机游戏虚拟摇杆底座，低多边形卡通风格，
 半透明圆形，绿色边框，透明背景，
@@ -325,6 +353,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **按钮 A/B**：
+
 ```
 手机游戏动作按钮，低多边形卡通足球主题，
 绿色圆形，白色边框，透明背景，
@@ -336,6 +365,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：512×64（透明 PNG）
 **用途**：状态条
 **Prompt**：
+
 ```
 手机游戏进度条底框，低多边形卡通足球主题，
 绿白配色，圆角矩形，透明背景，
@@ -351,6 +381,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：2~3 张
 **用途**：阿根廷复古球衣、球场氛围
 **Prompt**：
+
 ```
 3D Q版低多边形迭戈·马拉多纳，1986阿根廷球衣，
 黑色短发，带球奔跑，复古足球场背景，
@@ -362,6 +393,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **数量**：2~3 张
 **用途**：阿根廷球衣、决赛场景
 **Prompt**：
+
 ```
 3D Q版低多边形莱昂内尔·梅西，2022阿根廷球衣，
 胡须，短发，庆祝姿势，世界杯决赛球场背景，
@@ -377,6 +409,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1080×1920
 **用途**：抖音封面/分享图
 **Prompt**：
+
 ```
 竖屏手机游戏海报，2026 FIFA世界杯，
 3D Q版足球运动员踢球，彩色体育场，
@@ -390,6 +423,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1920×1080
 **用途**：商店/活动 banner
 **Prompt**：
+
 ```
 横屏手机游戏横幅，2026 FIFA世界杯，
 3D Q版足球运动员动作场景，彩色体育场，
@@ -402,6 +436,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1080×1920
 
 **主菜单**：
+
 ```
 手机足球游戏主菜单界面样机，低多边形卡通3D风格，
 开始按钮，世界杯主题，体育场背景，
@@ -409,6 +444,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **比赛中**：
+
 ```
 手机足球游戏对局界面样机，低多边形卡通3D，
 球员在绿色球场上，顶部比分牌，底部摇杆和按钮，
@@ -416,6 +452,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **选队界面**：
+
 ```
 手机足球游戏选队界面样机，低多边形卡通3D，
 各国国旗，球员头像，体育场背景，
@@ -423,6 +460,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **名场面模式**：
+
 ```
 手机足球游戏名场面模式样机，低多边形卡通3D，
 球员即将射门，屏幕显示选择选项，体育场观众，
@@ -430,6 +468,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 ```
 
 **结算界面**：
+
 ```
 手机足球游戏胜利结算界面样机，低多边形卡通3D，
 分数显示，奖杯，庆祝彩带，
@@ -445,6 +484,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：512×512 / 1080×1080
 **用途**：游戏图标、启动画面
 **Prompt**：
+
 ```
 低多边形卡通3D世界杯游戏Logo，中心是黑白足球，
 周围环绕美国星条、加拿大枫叶、墨西哥绿白红三色元素，
@@ -457,6 +497,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1080×1080
 **用途**：宣传海报、加载界面
 **Prompt**：
+
 ```
 低多边形卡通3D世界杯游戏Logo，金色世界杯奖杯居中，
 背景融合自由女神像、雪山枫叶、玛雅金字塔剪影，
@@ -469,6 +510,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：1080×1920
 **用途**：竖版宣传海报、抖音封面
 **Prompt**：
+
 ```
 低多边形卡通3D足球游戏宣传Logo，Q版球员射门动作，
 足球拖出红蓝绿三色轨迹，代表美国加拿大墨西哥，
@@ -481,6 +523,7 @@ FIFA World Cup 2026, soccer theme, bright lighting, no text
 **尺寸**：512×512
 **用途**：小图标、角标、水印
 **Prompt**：
+
 ```
 极简低多边形世界杯徽章Logo，圆形构图，
 中心足球图案，外圈文字区域，
