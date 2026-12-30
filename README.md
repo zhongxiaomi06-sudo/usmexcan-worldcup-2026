@@ -83,7 +83,27 @@
 4. 保持 Low-poly 卡通 3D 风格一致
 5. 如担心版权问题，可用虚构球队替代真实国家队
 
+## 官方 CLI
+
+本仓库的造世界设置和编辑器操作只使用官方 `douyin-world` CLI，禁止使用旧 MCP、CDP、内部 CLI 或桌面自动化路线。仓库级约束见 [AGENTS.md](AGENTS.md)。
+
+```sh
+# 检查官方 CLI 安装与本机接入
+douyin-world setup cli status
+
+# 阅读工作流程，查看命令参数
+douyin-world guide workflow
+douyin-world <scope> --help
+
+# 发现并核验当前编辑器实例
+douyin-world instance list
+douyin-world instance status --instance <instanceId>
+```
+
+后续作者资源、场景和运行操作分别通过 `authoring`、`scene`、`runtime` 命令完成，执行前必须核验项目、实例及目标 ID。
+
 ## 文档索引
 
+- [中东世界上下文与 Kimi 会话检查](docs/middle-east-context-handoff.md) — 当前目录、会话入口、已验证证据与待完成事项
 - [Prompt 手册](docs/prompts.md) — 所有 AI 生成 prompt
 - [素材跟踪表](docs/assets-tracker.md) — 清单和生成状态

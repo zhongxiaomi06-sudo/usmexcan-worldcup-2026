@@ -1,0 +1,554 @@
+{
+  "baseVersion": "hamlet-player-uri-072c65d682a3fae2",
+  "controllerKey": "player.default",
+  "assets": [
+    {
+      "assetId": "zaizai.idle",
+      "uri": "hamlet-ugc/aigc_editor/dev/unity/8787225656578.glb",
+      "style": "gagas",
+      "clips": [
+        {
+          "animationIndex": 0,
+          "animationName": "StandIdle",
+          "loop": true
+        }
+      ]
+    },
+    {
+      "assetId": "zaizai.greet",
+      "uri": "hamlet-ugc/aigc_editor/dev/unity/8787225658882.glb",
+      "style": "gagas",
+      "clips": [
+        {
+          "animationIndex": 0,
+          "animationName": "GreetWave",
+          "loop": false
+        }
+      ]
+    },
+    {
+      "assetId": "zaizai.inspect",
+      "uri": "hamlet-ugc/aigc_editor/dev/unity/8787225644034.glb",
+      "style": "gagas",
+      "clips": [
+        {
+          "animationIndex": 0,
+          "animationName": "CalmNod",
+          "loop": false
+        }
+      ]
+    },
+    {
+      "assetId": "zaizai.cheer",
+      "uri": "hamlet-ugc/aigc_editor/dev/unity/8787225649410.glb",
+      "style": "gagas",
+      "clips": [
+        {
+          "animationIndex": 0,
+          "animationName": "WarmCheer",
+          "loop": false
+        }
+      ]
+    },
+    {
+      "assetId": "zaizai.reflect",
+      "uri": "hamlet-ugc/aigc_editor/dev/unity/8787225651970.glb",
+      "style": "gagas",
+      "clips": [
+        {
+          "animationIndex": 0,
+          "animationName": "QuietReflect",
+          "loop": true
+        }
+      ]
+    }
+  ],
+  "patch": {
+    "motions": {
+      "builtin:f70b9c3131322d34e9e23436619605d3:7400000": {
+        "kind": "clip",
+        "assetId": "zaizai.idle",
+        "clipName": "StandIdle"
+      }
+    },
+    "parameters": {
+      "ZaizaiGreet": {
+        "$add": true,
+        "type": "Bool",
+        "default": false
+      },
+      "ZaizaiInspect": {
+        "$add": true,
+        "type": "Bool",
+        "default": false
+      },
+      "ZaizaiCheer": {
+        "$add": true,
+        "type": "Bool",
+        "default": false
+      },
+      "ZaizaiReflect": {
+        "$add": true,
+        "type": "Bool",
+        "default": false
+      }
+    },
+    "stateMachines": {
+      "sm:Base_0": {
+        "childNodes": [
+          "state:Base_0/Grounded",
+          "state:Base_0/Airborne",
+          "smref:Base_0/Swimming",
+          "smref:Base_0/Flying",
+          "state:Base_0/ZaizaiGreet",
+          "state:Base_0/ZaizaiInspect",
+          "state:Base_0/ZaizaiCheer",
+          "state:Base_0/ZaizaiReflect"
+        ]
+      }
+    },
+    "nodes": {
+      "state:Base_0/ZaizaiGreet": {
+        "$add": true,
+        "type": "state",
+        "name": "ZaizaiGreet",
+        "stateMachine": "sm:Base_0",
+        "speed": 1,
+        "mirror": false,
+        "motion": {
+          "kind": "clip",
+          "assetId": "zaizai.greet",
+          "clipName": "GreetWave"
+        },
+        "id": "state:Base_0/ZaizaiGreet"
+      },
+      "state:Base_0/ZaizaiInspect": {
+        "$add": true,
+        "type": "state",
+        "name": "ZaizaiInspect",
+        "stateMachine": "sm:Base_0",
+        "speed": 1,
+        "mirror": false,
+        "motion": {
+          "kind": "clip",
+          "assetId": "zaizai.inspect",
+          "clipName": "CalmNod"
+        },
+        "id": "state:Base_0/ZaizaiInspect"
+      },
+      "state:Base_0/ZaizaiCheer": {
+        "$add": true,
+        "type": "state",
+        "name": "ZaizaiCheer",
+        "stateMachine": "sm:Base_0",
+        "speed": 1,
+        "mirror": false,
+        "motion": {
+          "kind": "clip",
+          "assetId": "zaizai.cheer",
+          "clipName": "WarmCheer"
+        },
+        "id": "state:Base_0/ZaizaiCheer"
+      },
+      "state:Base_0/ZaizaiReflect": {
+        "$add": true,
+        "type": "state",
+        "name": "ZaizaiReflect",
+        "stateMachine": "sm:Base_0",
+        "speed": 1,
+        "mirror": false,
+        "motion": {
+          "kind": "clip",
+          "assetId": "zaizai.reflect",
+          "clipName": "QuietReflect"
+        },
+        "id": "state:Base_0/ZaizaiReflect"
+      }
+    },
+    "transitions": {
+      "tr:zaizai:enter:greet": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/Grounded",
+        "to": "state:Base_0/ZaizaiGreet",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.16,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "If",
+            "threshold": 0
+          },
+          {
+            "parameter": "Forward",
+            "mode": "Less",
+            "threshold": 0.08
+          },
+          {
+            "parameter": "ZaizaiGreet",
+            "mode": "If",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:enter:greet"
+      },
+      "tr:zaizai:exit:greet:param": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiGreet",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.14,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "ZaizaiGreet",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:greet:param"
+      },
+      "tr:zaizai:exit:greet:move": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiGreet",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.12,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "Forward",
+            "mode": "Greater",
+            "threshold": 0.08
+          }
+        ],
+        "id": "tr:zaizai:exit:greet:move"
+      },
+      "tr:zaizai:exit:greet:air": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiGreet",
+        "to": "state:Base_0/Airborne",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.1,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:greet:air"
+      },
+      "tr:zaizai:exit:greet:done": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiGreet",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": true,
+        "exitTime": 0.95,
+        "duration": 0.18,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [],
+        "id": "tr:zaizai:exit:greet:done"
+      },
+      "tr:zaizai:enter:inspect": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/Grounded",
+        "to": "state:Base_0/ZaizaiInspect",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.16,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "If",
+            "threshold": 0
+          },
+          {
+            "parameter": "Forward",
+            "mode": "Less",
+            "threshold": 0.08
+          },
+          {
+            "parameter": "ZaizaiInspect",
+            "mode": "If",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:enter:inspect"
+      },
+      "tr:zaizai:exit:inspect:param": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiInspect",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.14,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "ZaizaiInspect",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:inspect:param"
+      },
+      "tr:zaizai:exit:inspect:move": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiInspect",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.12,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "Forward",
+            "mode": "Greater",
+            "threshold": 0.08
+          }
+        ],
+        "id": "tr:zaizai:exit:inspect:move"
+      },
+      "tr:zaizai:exit:inspect:air": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiInspect",
+        "to": "state:Base_0/Airborne",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.1,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:inspect:air"
+      },
+      "tr:zaizai:exit:inspect:done": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiInspect",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": true,
+        "exitTime": 0.95,
+        "duration": 0.18,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [],
+        "id": "tr:zaizai:exit:inspect:done"
+      },
+      "tr:zaizai:enter:cheer": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/Grounded",
+        "to": "state:Base_0/ZaizaiCheer",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.16,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "If",
+            "threshold": 0
+          },
+          {
+            "parameter": "Forward",
+            "mode": "Less",
+            "threshold": 0.08
+          },
+          {
+            "parameter": "ZaizaiCheer",
+            "mode": "If",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:enter:cheer"
+      },
+      "tr:zaizai:exit:cheer:param": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiCheer",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.14,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "ZaizaiCheer",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:cheer:param"
+      },
+      "tr:zaizai:exit:cheer:move": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiCheer",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.12,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "Forward",
+            "mode": "Greater",
+            "threshold": 0.08
+          }
+        ],
+        "id": "tr:zaizai:exit:cheer:move"
+      },
+      "tr:zaizai:exit:cheer:air": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiCheer",
+        "to": "state:Base_0/Airborne",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.1,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:cheer:air"
+      },
+      "tr:zaizai:exit:cheer:done": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiCheer",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": true,
+        "exitTime": 0.95,
+        "duration": 0.18,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [],
+        "id": "tr:zaizai:exit:cheer:done"
+      },
+      "tr:zaizai:enter:reflect": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/Grounded",
+        "to": "state:Base_0/ZaizaiReflect",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.2,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "If",
+            "threshold": 0
+          },
+          {
+            "parameter": "Forward",
+            "mode": "Less",
+            "threshold": 0.08
+          },
+          {
+            "parameter": "ZaizaiReflect",
+            "mode": "If",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:enter:reflect"
+      },
+      "tr:zaizai:exit:reflect:param": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiReflect",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.15,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "ZaizaiReflect",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:reflect:param"
+      },
+      "tr:zaizai:exit:reflect:move": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiReflect",
+        "to": "state:Base_0/Grounded",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.12,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "Forward",
+            "mode": "Greater",
+            "threshold": 0.08
+          }
+        ],
+        "id": "tr:zaizai:exit:reflect:move"
+      },
+      "tr:zaizai:exit:reflect:air": {
+        "$add": true,
+        "scopeStateMachine": "sm:Base_0",
+        "from": "state:Base_0/ZaizaiReflect",
+        "to": "state:Base_0/Airborne",
+        "hasExitTime": false,
+        "exitTime": 0,
+        "duration": 0.1,
+        "fixedDuration": true,
+        "canTransitionToSelf": false,
+        "conditions": [
+          {
+            "parameter": "OnGround",
+            "mode": "IfNot",
+            "threshold": 0
+          }
+        ],
+        "id": "tr:zaizai:exit:reflect:air"
+      }
+    }
+  }
+}

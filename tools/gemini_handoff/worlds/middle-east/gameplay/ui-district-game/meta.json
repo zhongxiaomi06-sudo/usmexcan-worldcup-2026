@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "ui-district-game",
+  "displayName": "文化共建操作界面",
+  "summary": "templateGate=none；轻量动态文本与通用操作按钮，不使用具象图标"
+}

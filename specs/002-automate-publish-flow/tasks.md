@@ -1,0 +1,25 @@
+# Tasks: 官方发布流程自动化检测
+
+- [x] T001 建立 spec、plan、research、data model、contract、quickstart 和 requirements checklist
+- [x] T002 为身份映射、节点识别和原位替换编写失败测试
+- [x] T003 为只读状态、阶段判定、停机门禁和备份编写失败测试
+- [x] T004 实现项目、GLB、场景、预览和日志只读采集
+- [x] T005 实现唯一阶段、阻塞和下一步判定
+- [x] T006 实现三模组身份映射解析与严格校验
+- [x] T007 实现四字段原位替换和非目标数据不变验证
+- [x] T008 实现编辑器运行门禁、备份、原子写入和写后回读
+- [x] T009 实现发布/资源错误日志的保守解析
+- [x] T010 完成 CLI JSON 契约和退出码测试
+- [x] T011 修订 `docs/agent-field-guide.md` 中导入入口、时效与正式发布证据级别
+- [x] T012 修订 `docs/agent-operation-manual.md` 中现场状态、自动化命令和操作边界
+- [x] T013 运行新旧测试、现场只读检测并证明 scene.data hash 未变
+- [x] T014 修正 CDP 导入探针，单次调用官方 importer 并返回新 assetId/URI，避免状态机重复消费
+- [x] T015 增加 Runtime Module Geometry 元数据修复与 V8 校验，阻止 Topology 插片树加载错误
+- [x] T016 修正手工场景节点的模型风格：通用模型使用 Minimal(2)，不再复用 CardTree(5)
+- [x] T017 将普通场景脚本名确定性迁移为 UUID v4，并同步绑定、移除非法空 referencePath
+- [x] T018 修复 AI 站位常量生成语法并为已知损坏内容提供最小迁移与 V10 校验
+- [x] T019 接受官方新式 `model__upload_*` URI，并以场景后生成的新二维码判定 `PREVIEW_READY`
+- [x] T020 完成真实最小链路：项目加载、手机预览、时间戳与二维码哈希更新
+- [x] T021 建立完整发布关口登记，规范记录 3D 视口、手机实机、正式上传、审核和跨会话持久化的剩余卡点
+- [x] T022 使新二维码证据优先于场景就绪日志，避免预览成功被状态机降级
+- [x] T023 将完整发布关口合并回 Kimi Agent 操作手册并删除分叉文档
